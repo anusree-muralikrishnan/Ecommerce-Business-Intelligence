@@ -1,0 +1,13 @@
+Check,Count,Percentage
+Total Records,1067371,100.0
+Missing Descriptions,4382,0.41
+Missing Customer IDs,243007,22.77
+Duplicate Records,34335,3.22
+Negative Quantities,22950,2.15
+Zero Quantities,0,0.0
+Zero or Negative Prices,6207,0.58
+Cancelled Invoice Records,19494,1.83
+Unique Cancelled Invoices,8292,0.78
+Unique Customers,5942,0.56
+Unique Products,5305,0.5
+Unique Countries,43,0.0

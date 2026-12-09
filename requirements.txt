@@ -1,0 +1,8 @@
+pandas
+numpy
+openpyxl
+sqlalchemy
+psycopg[binary]
+jupyter
+matplotlib
+seaborn

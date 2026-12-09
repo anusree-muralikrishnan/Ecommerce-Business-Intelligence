@@ -1,0 +1,30 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and credentials
+.env
+.env.*
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Raw dataset - do not upload
+data/raw/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Exclude intermediate processed datasets
+data/processed/*
+!data/processed/rfm_customer_segments.csv
